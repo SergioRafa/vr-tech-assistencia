@@ -164,7 +164,7 @@ export default function QuoteBuilder() {
                           : "border-slate-600 bg-slate-950"
                       }`}
                     >
-                      {checked && <Check className="h-3.5 w-3.5 stroke-[3]" />}
+                      {checked && <Check className="h-3.5 w-3.5 stroke-3" />}
                     </span>
                     <span className="font-medium">{service.shortLabel}</span>
                   </button>

@@ -12,7 +12,7 @@ import { buildWhatsAppUrl } from "../utils/whatsapp";
 
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden border-b border-slate-800/80 bg-gradient-to-b from-slate-900 via-slate-950 to-slate-950 pt-10 pb-14 sm:pt-16 sm:pb-20">
+    <section className="relative overflow-hidden border-b border-slate-800/80 bg-linear-to-b from-slate-900 via-slate-950 to-slate-950 pt-10 pb-14 sm:pt-16 sm:pb-20">
       {/* Brilho sutil de fundo */}
       <div
         aria-hidden="true"

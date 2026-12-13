@@ -7,7 +7,7 @@ export const siteConfig = {
   baseNeighborhood: "Casa de Pedra",
   whatsapp: {
     phone: "5524999840645",
-    displayPhone: "(24) 99999-9999",
+    displayPhone: "(24) 999840645",
     defaultMessage:
       "Olá, Sergio! Vim pelo site da VR Tech Assistência e gostaria de solicitar um orçamento.",
   },

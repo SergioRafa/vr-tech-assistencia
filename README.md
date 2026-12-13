@@ -1,16 +1,31 @@
-# React + Vite
+# VR Tech Assistência — Sergio Rafael
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Site institucional e plataforma de triagem rápida para serviços de manutenção, upgrades de hardware e montagem de PCs e notebooks em **Volta Redonda - RJ**.
 
-Currently, two official plugins are available:
+## Arquitetura e Tecnologias
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **React 19 + Vite**
+- **Tailwind CSS v4** (Design Mobile-First e tema escuro técnico)
+- **Lucide React** (Iconografia)
 
-## React Compiler
+```text
+src/
+├── config/      # Configurações centralizadas da marca, WhatsApp e regiões atendidas
+├── data/        # Catálogo de serviços, etapas do processo e FAQ
+├── utils/       # Gerador puro de links seguros da API do WhatsApp (wa.me)
+└── components/  # Componentes modulares e responsivos de UI
+Funcionalidades
+Catálogo de Serviços: Detalhamento técnico com CTA direto por serviço.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Simulador de Pré-Orçamento: Triagem interativa por tipo de equipamento (Notebook/Desktop), modalidade (Atendimento no Local ou Bancada na Casa de Pedra) e serviços desejados.
 
-## Expanding the Oxlint configuration
+FAQ Interativo: Acordeão acessível para dúvidas frequentes.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+
+### 3. Build de Produção e Commit Final no Git
+No terminal do VS Code (`Ctrl + '`), pare o servidor (`Ctrl + C`), valide se o build de produção gera sem erros e salve o commit final:
+
+```powershell
+npm run build
+git add .
+git commit -m "docs: adiciona README e finaliza configuracao de producao"
