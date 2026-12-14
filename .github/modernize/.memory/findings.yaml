@@ -1,0 +1,17 @@
+version: 1
+findings:
+  - id: "npm-check-updates::07d98ca4a891"
+    skill: "npm-check-updates"
+    source: "npm-check-updates"
+    severity: "info"
+    title: "JavaScript/TypeScript dependency updates"
+    location: "(unknown)"
+    line: null
+    first_seen: "2026-12-14T13:48:17.785Z"
+    last_seen: "2026-12-14T13:48:17.785Z"
+    state: "new"
+    state_changed_at: "2026-12-14T13:48:17.785Z"
+    state_reason: ""
+    rationale: "C:\\Users\\Claúdia Guindane\\vr-tech-assistencia\\.github\\modernize\\.memory\\runs\\20261214134730\\javascript\\js-assessment-report.md"
+    runs:
+      - "20261214134730"
